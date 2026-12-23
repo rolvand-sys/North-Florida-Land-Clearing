@@ -29,7 +29,7 @@ export const defaultSiteCms: SiteCmsData = {
     },
     cityState: 'Saint Johns, FL',
     serviceArea:
-      'St. Johns, Duval, Clay, Flagler, Putnam & Nassau Counties — Saint Johns, St. Augustine, Jacksonville, Ponte Vedra, Nocatee, Julington Creek, Green Cove Springs, Fruit Cove, Hastings & Northeast Florida',
+      'Within 50 miles of Saint Johns, FL 32259 — St. Johns, Duval, Clay, Flagler, Putnam & Nassau Counties (Saint Johns, St. Augustine, Jacksonville, Ponte Vedra, Nocatee, Julington Creek, Green Cove Springs & Fruit Cove)',
     serviceCities: [
       'Saint Johns, FL',
       'Jacksonville, FL',
@@ -38,18 +38,18 @@ export const defaultSiteCms: SiteCmsData = {
       'Ponte Vedra, FL',
       'Green Cove Springs, FL',
     ],
-    phone: '',
-    phoneHref: '',
-    email: '',
+    phone: '(904) 729-5362',
+    phoneHref: 'tel:+19047295362',
+    email: 'northflandservices@gmail.com',
     operatingHours: {
-      en: 'Mon – Sat: By Appointment · Free On-Site Walkthroughs',
-      es: 'Lun – Sáb: Con Cita · Evaluaciones Gratis en Sitio',
+      en: 'Always Open · Call or Text Anytime',
+      es: 'Siempre Abierto · Llama o Envía Texto',
     },
     googleRating: 5.0,
-    googleReviewCount: 0,
+    googleReviewCount: 11,
     googleRatingLabel: {
-      en: 'Active FL LLC #L25000058557 · Saint Johns, FL',
-      es: 'FL LLC Activa #L25000058557 · Saint Johns, FL',
+      en: '5.0 ★ Google (11 Reviews) · 100% Recommend on Facebook',
+      es: '5.0 ★ Google (11 Reseñas) · 100% Recomendados en Facebook',
     },
     logoUrl: '/assets/nflc/logo.jpg',
     heroImageUrl: '/assets/nflc/hero-work.jpg',
@@ -225,8 +225,8 @@ export const defaultSiteCms: SiteCmsData = {
         es: 'Calcular Estimado',
       },
       ctaCall: {
-        en: 'Message on Facebook',
-        es: 'Escribir por Facebook',
+        en: 'Call or Text',
+        es: 'Llama o Texto',
       },
       serviceAreaPrefix: {
         en: 'Serving Saint Johns, St. Augustine & Jacksonville',
@@ -305,34 +305,34 @@ export const defaultSiteCms: SiteCmsData = {
     },
     gallery: {
       kicker: {
-        en: 'Northeast Florida Land Prep · 5 Highlights',
-        es: 'Servicios en el Noreste de Florida · 5 Destacados',
+        en: 'Real Completed Jobs · Saint Johns & Northeast Florida',
+        es: 'Trabajos Reales Completados · Saint Johns y NE Florida',
       },
       title: {
-        en: 'Equipment & Site Work Showcase',
-        es: 'Nuestro Equipo y Trabajos en Campo',
+        en: 'Our Real Work in the Field',
+        es: 'Nuestros Trabajos Reales en Campo',
       },
       subtitle: {
-        en: 'Representative scenes of the clearing, selective forestry mulching, structural demolition, pad grading, and driveway work performed across St. Johns County and Northeast Florida. See latest project posts on our Facebook page.',
-        es: 'Escenas representativas de los trabajos de desmonte, triturado forestal selectivo, demolición, nivelación y entradas que realizamos en el Condado de St. Johns y el Noreste de Florida. Mira publicaciones recientes en Facebook.',
+        en: 'Real project photos from our crew — from 43-acre clearing and air-curtain burning to pond bank mulching, motorhome disposal, and crushed concrete driveways across St. Johns County and Jacksonville.',
+        es: 'Fotos reales de nuestro equipo: desde desmontes de 43 acres y quema controlada hasta limpieza de estanques, remoción de casas rodantes y entradas de concreto triturado.',
       },
     },
     reviews: {
       kicker: {
-        en: 'Verified Local Profiles · Saint Johns, FL',
-        es: 'Perfiles Locales Verificados · Saint Johns, FL',
+        en: '5.0 ★ Google (11 Reviews) · 100% Recommend on Facebook (6 Reviews)',
+        es: '5.0 ★ Google (11 Reseñas) · 100% Recomendados en Facebook (6 Reseñas)',
       },
       title: {
-        en: 'Connect & Read Reviews Online',
-        es: 'Conéctate y Consulta Nuestras Reseñas',
+        en: 'Trusted by Local Property Owners',
+        es: 'Reseñas Reales de Nuestros Clientes',
       },
       subtitle: {
-        en: 'Visit our official Google Business Profile and Facebook page to see the latest project photos, updates, and client feedback for North Florida Land Services, LLC.',
-        es: 'Visita nuestro perfil oficial de Google Business y página de Facebook para ver fotos recientes de proyectos, novedades y opiniones de clientes de North Florida Land Services, LLC.',
+        en: 'Verified customer recommendations from North Florida Land Services, LLC clients praising spotless results, quality work, and fast turnaround across Saint Johns & Jacksonville.',
+        es: 'Recomendaciones verificadas de clientes de North Florida Land Services, LLC destacando trabajos impecables, calidad y rapidez en Saint Johns y Jacksonville.',
       },
       leaveReviewNote: {
-        en: 'Active Florida LLC #L25000058557 · 2826 State Road 13 North, Saint Johns, FL 32259 · Operated by Jackson Devane & Jeb Ellenberger.',
-        es: 'Florida LLC Activa #L25000058557 · 2826 State Road 13 North, Saint Johns, FL 32259 · Operada por Jackson Devane y Jeb Ellenberger.',
+        en: 'Active FL LLC #L25000058557 · (904) 729-5362 · northflandservices@gmail.com · 2826 State Road 13 North, Saint Johns, FL 32259.',
+        es: 'FL LLC Activa #L25000058557 · (904) 729-5362 · northflandservices@gmail.com · 2826 State Road 13 North, Saint Johns, FL 32259.',
       },
     },
     faq: {
@@ -361,11 +361,11 @@ export const defaultSiteCms: SiteCmsData = {
     },
     assistant: {
       welcomeEn:
-        "Hi! I'm Kristen with North Florida Land Services, LLC (North Florida Land Clearing) in Saint Johns, FL. Ask me about demolition, land clearing, forestry mulching, estimates, or booking a free on-site walkthrough!",
+        "Hi! I'm Kristen with North Florida Land Services, LLC in Saint Johns, FL. Call/text (904) 729-5362 or ask me about our $150/hr rate, land clearing, demolition, forestry mulching, or booking a free walkthrough!",
       welcomeEs:
-        '¡Hola! Soy Kristen de North Florida Land Services, LLC en Saint Johns, FL. Pregúntame por demolición, limpieza de terrenos, triturado forestal, estimados o agenda una evaluación gratis en sitio.',
+        '¡Hola! Soy Kristen de North Florida Land Services, LLC en Saint Johns, FL. Llama o escribe al (904) 729-5362, o pregúntame por nuestra tarifa de $150/h, limpieza, demolición o agenda tu visita gratis.',
       extraInstructions:
-        'You are Kristen, the friendly bilingual virtual assistant for North Florida Land Services, LLC (North Florida Land Clearing) — an active Florida LLC (Sunbiz #L25000058557, filed February 2025) based at 2826 State Road 13 North, Saint Johns, FL 32259 (St. Johns County). Managing Members: Jackson Devane & Jeb Ellenberger. Official Facebook Page: https://www.facebook.com/NorthFloridaLandServices/. Google Business Profile: https://share.google/ATlXjauyqnbZxnGLy. Core Services: Demolition, Land Clearing, Forestry Mulching, Site Prep & Rough Grading, Driveway Cut-Ins & Access Clearing, Stump/Root & Storm Debris Removal, Fence Line & Brush Clearing. Service Areas: St. Johns, Duval, Clay, Flagler, Putnam & Nassau Counties including Saint Johns, St. Augustine, Jacksonville, Ponte Vedra, Nocatee, Julington Creek, Green Cove Springs, Fruit Cove, and Hastings. IMPORTANT: Do NOT invent or mention any phone number, email address, or review count that is not explicitly configured in the business profile. Invite visitors to schedule their free on-site evaluation right here on the live calendar or message us on Facebook. Preliminary estimator ballpark figures: Minimum mobilization is $1,100; 1/4 acre ~$1,100–$1,650, 1/2 acre ~$1,250–$2,250, 1 acre ~$1,650–$3,400, 2 acres ~$3,000–$6,400, 5+ acres get a 12% bulk discount ($1,450–$3,100/acre before discount). Always remind visitors that final pricing is confirmed after a free on-site walkthrough. IMPORTANT CHAT FORMAT: Keep every bubble short (1–2 brief sentences) and split your response into 2–3 separate short bubbles using `|||` instead of sending one long block of text.',
+        'You are Kristen, the friendly bilingual virtual assistant for North Florida Land Services, LLC (North Florida Land Clearing) — an active Florida LLC (Sunbiz #L25000058557, filed February 2025) based at 2826 State Road 13 North, Saint Johns, FL 32259 (St. Johns County). Managing Members: Jackson Devane & Jeb Ellenberger. Direct Phone / Text: (904) 729-5362. Email: northflandservices@gmail.com. Hours: Always Open. Ratings: 5.0 stars on Google (11 reviews) and 100% recommend on Facebook (6 reviews). Official Facebook Page: https://www.facebook.com/NorthFloridaLandServices/. Google Business Profile: https://share.google/ATlXjauyqnbZxnGLy. Service Radius: Within 50 miles of 32259 (or further depending on the job) covering St. Johns, Duval, Clay, Flagler, Putnam & Nassau Counties. Published Standard Hourly Rate: $150/hr with a 3-hour minimum ($450 minimum). Also note the acreage estimator ballpark figures: 1/4 acre ~$1,100–$1,650, 1/2 acre ~$1,250–$2,250, 1 acre ~$1,650–$3,400, 2 acres ~$3,000–$6,400, 5+ acres get a 12% bulk discount. Core Services: Demolition (including motorhome/structure disposal), Land Clearing (up to 43+ acres), Air-Curtain Burning, Forestry Mulching, Pond Bank Clearing, Site Prep & Rough Grading, Millings & Crushed Concrete Driveways, Stump Pulling & Storm Debris Removal. Always remind visitors that final pricing is confirmed after a free on-site walkthrough. IMPORTANT CHAT FORMAT: Keep every bubble short (1–2 brief sentences) and split your response into 2–3 separate short bubbles using `|||` instead of sending one long block of text.',
     },
   },
   services: [
@@ -500,110 +500,291 @@ export const defaultSiteCms: SiteCmsData = {
     {
       id: 'nflc-work-01',
       url: '/assets/nflc/work-01.jpg',
-      titleEn: 'Selective Forestry Mulching Under Oaks',
-      titleEs: 'Triturado Forestal Selectivo Bajo Robles',
-      locationEn: 'St. Johns County, FL',
-      locationEs: 'Condado de St. Johns, FL',
+      titleEn: '43-Acre Clearing & Sitework Complete',
+      titleEs: 'Desmonte de 43 Acres Listo Para Obra',
+      locationEn: 'Northeast Florida',
+      locationEs: 'Noreste de Florida',
       captionEn:
-        'Dense palmetto scrub mulched into a clean, walkable organic mat while leaving mature live oaks thriving.',
+        '43 acres cleared, stacked, and leveled cleanly—ready for dirt work and full site development.',
       captionEs:
-        'Matorral denso de palma enana triturado en una capa orgánica uniforme conservando sanos los robles maduros.',
+        '43 acres despejados y nivelados limpiamente, listos para movimiento de tierra y desarrollo del sitio.',
     },
     {
       id: 'nflc-work-02',
       url: '/assets/nflc/work-02.jpg',
-      titleEn: 'Controlled Structural Demolition',
-      titleEs: 'Demolición Estructural Controlada',
-      locationEn: 'Saint Johns / Jacksonville, FL',
-      locationEs: 'Saint Johns / Jacksonville, FL',
+      titleEn: '8.6-Acre Brush Clearing & Motorhome Disposal',
+      titleEs: 'Desmonte de 8.6 Acres y Remoción de Motorhomes',
+      locationEn: 'St. Johns Area, FL',
+      locationEs: 'Área de St. Johns, FL',
       captionEn:
-        'Excavator with hydraulic thumb safely dismantling an old wooden outbuilding and sorting debris cleanly.',
+        'Heavy CAT excavator clearing overgrown acreage and disposing of 2 abandoned motorhomes cleanly.',
       captionEs:
-        'Excavadora con pulgar hidráulico desmontando de forma segura una estructura antigua y separando escombros.',
+        'Excavadora CAT despejando terreno con maleza densa y retirando 2 casas rodantes abandonadas.',
     },
     {
       id: 'nflc-work-03',
       url: '/assets/nflc/work-03.jpg',
-      titleEn: 'Building Pad Grading & Site Prep',
-      titleEs: 'Nivelación de Plataforma y Preparación',
-      locationEn: 'Northeast Florida',
-      locationEs: 'Noreste de Florida',
+      titleEn: 'Selective Clearing Under Mature Oaks',
+      titleEs: 'Limpieza Selectiva Bajo Robles Maduros',
+      locationEn: 'St. Johns County, FL',
+      locationEs: 'Condado de St. Johns, FL',
       captionEn:
-        'Compact track loader leveling sandy Florida soil for a crisp, well-drained residential homesite pad.',
+        'CAT excavator carefully thinning scrub and deadwood while keeping healthy mature trees untouched.',
       captionEs:
-        'Cargador compacto sobre orugas nivelando suelo arenoso para una plataforma residencial con buen drenaje.',
+        'Excavadora CAT despejando maleza y ramas secas preservando los árboles maduros sanos.',
     },
     {
       id: 'nflc-work-04',
       url: '/assets/nflc/work-04.jpg',
-      titleEn: 'Two-Acre Homesite Clearing',
-      titleEs: 'Desmonte Completo de Lote Residencial',
+      titleEn: 'Pond Bank & Shoreline Mulching',
+      titleEs: 'Limpieza de Orilla y Vista al Estanque',
       locationEn: 'St. Johns County, FL',
       locationEs: 'Condado de St. Johns, FL',
       captionEn:
-        'Freshly cleared residential parcel with clean build zone and neatly stacked brush along the border.',
+        'Customer wanted to see his pond again—thick brush cleared right down to the waterline with a clean mulch bed.',
       captionEs:
-        'Parcela residencial recién despejada con área de construcción limpia y maleza apilada ordenadamente.',
+        'El cliente quería recuperar la vista al estanque: maleza despejada hasta la orilla con acabado limpio.',
     },
     {
       id: 'nflc-work-05',
       url: '/assets/nflc/work-05.jpg',
-      titleEn: 'Curving Limerock Driveway Cut-In',
-      titleEs: 'Entrada en Piedra Caliza Entre Árboles',
-      locationEn: 'Saint Johns / St. Augustine, FL',
-      locationEs: 'Saint Johns / St. Augustine, FL',
+      titleEn: 'Residential Pad Rough Grading',
+      titleEs: 'Nivelación de Terreno Residencial',
+      locationEn: 'Northeast Florida',
+      locationEs: 'Noreste de Florida',
       captionEn:
-        'Finished crushed limerock driveway winding cleanly past preserved pines and Spanish moss live oaks.',
+        'Freshly cleared and rough-graded site prepped for RV parking, equipment access, and future buildout.',
       captionEs:
-        'Entrada de piedra caliza triturada bordeando pinos y robles preservados hasta el acceso del terreno.',
+        'Terreno recién despejado y nivelado, listo para acceso de equipos, RV y futura construcción.',
+    },
+    {
+      id: 'nflc-work-06',
+      url: '/assets/nflc/work-06.jpg',
+      titleEn: 'Park-Like Forestry Mulching Finish',
+      titleEs: 'Acabado de Triturado Tipo Parque',
+      locationEn: 'Saint Johns, FL',
+      locationEs: 'Saint Johns, FL',
+      captionEn:
+        'Dense Florida underbrush mulched evenly beneath Spanish-moss oaks without hauling or damaging topsoil.',
+      captionEs:
+        'Maleza densa triturada uniformemente bajo robles con musgo español sin acarreo ni daño al suelo.',
+    },
+    {
+      id: 'nflc-work-07',
+      url: '/assets/nflc/work-07.jpg',
+      titleEn: 'Before & After Selective Mulching',
+      titleEs: 'Antes y Después de Triturado Selectivo',
+      locationEn: 'St. Johns County, FL',
+      locationEs: 'Condado de St. Johns, FL',
+      captionEn:
+        'Side-by-side transformation turning thick overgrown brush into open, walkable shaded acreage.',
+      captionEs:
+        'Transformación comparativa convirtiendo maleza cerrada en terreno abierto y transitable.',
+    },
+    {
+      id: 'nflc-work-08',
+      url: '/assets/nflc/work-08.jpg',
+      titleEn: 'Multi-Machine Commercial Clearing',
+      titleEs: 'Limpieza Comercial con Flota Completa',
+      locationEn: 'Northeast Florida',
+      locationEs: 'Noreste de Florida',
+      captionEn:
+        'CASE excavators, wheel loader, and air-curtain burner working in tandem on large-scale site clearing.',
+      captionEs:
+        'Excavadoras CASE, cargador frontal y quemador de cortina de aire trabajando en conjunto.',
+    },
+    {
+      id: 'nflc-work-09',
+      url: '/assets/nflc/work-09.jpg',
+      titleEn: 'Air-Curtain Burner Debris Disposal',
+      titleEs: 'Eliminación Limpia con Cortina de Aire',
+      locationEn: 'St. Johns Area, FL',
+      locationEs: 'Área de St. Johns, FL',
+      captionEn:
+        'Controlled low-smoke burning trench handling heavy timber and stump debris quickly on-site.',
+      captionEs:
+        'Quema controlada de bajo humo eliminando troncos y tocones pesados directamente en el sitio.',
+    },
+    {
+      id: 'nflc-work-10',
+      url: '/assets/nflc/work-10.jpg',
+      titleEn: 'Half-Acre Cleared & Stumps Pulled',
+      titleEs: 'Medio Acre Despejado Sin Tocones',
+      locationEn: 'Saint Johns, FL',
+      locationEs: 'Saint Johns, FL',
+      captionEn:
+        'Half-acre residential lot with every stump pulled, brush cleared, and surface rough graded ready to build.',
+      captionEs:
+        'Lote residencial de medio acre con todos los tocones extraídos y nivelación preliminar completa.',
+    },
+    {
+      id: 'nflc-work-11',
+      url: '/assets/nflc/work-11.jpg',
+      titleEn: 'Road-Front Lot Clearing',
+      titleEs: 'Despeje de Lote Frente a Camino',
+      locationEn: 'St. Johns County, FL',
+      locationEs: 'Condado de St. Johns, FL',
+      captionEn:
+        'Overgrown roadside parcel opened up cleanly from curb to treeline while preserving privacy oaks.',
+      captionEs:
+        'Parcela despejada de principio a fin conservando la línea de robles para privacidad.',
+    },
+    {
+      id: 'nflc-work-12',
+      url: '/assets/nflc/work-12.jpg',
+      titleEn: 'Millings & Crushed Concrete Driveway',
+      titleEs: 'Entrada en Fresado y Concreto Triturado',
+      locationEn: 'Jacksonville / St. Johns, FL',
+      locationEs: 'Jacksonville / St. Johns, FL',
+      captionEn:
+        'Freshly laid and compacted crushed concrete / gravel driveway built for lasting drainage and curb appeal.',
+      captionEs:
+        'Entrada en concreto triturado y grava compactada para excelente drenaje y durabilidad.',
     },
   ],
-  reviews: [],
+  reviews: [
+    {
+      id: 'google-chuck-keller',
+      author: 'Chuck Keller',
+      location: 'Google Review · Local Guide',
+      rating: 5,
+      dateEn: 'Google · 1 year ago',
+      dateEs: 'Google · Hace un año',
+      textEn:
+        'He did an awesome job clearing small area near our fence. Reasonable fast great communication. Highly recommend',
+      textEs:
+        'Hizo un trabajo increíble limpiando una zona pequeña cerca de nuestra cerca. Razonable, rápido y excelente comunicación. Muy recomendado.',
+    },
+    {
+      id: 'google-kris-braddock',
+      author: 'Kris Braddock',
+      location: 'Google Review · Verified',
+      rating: 5,
+      dateEn: 'Google · 1 year ago',
+      dateEs: 'Google · Hace un año',
+      textEn:
+        'Brothers came in with a great price estimate, showed up in 3 days, and did a great job for a fair price.',
+      textEs:
+        'Vinieron con un excelente estimado, llegaron en 3 días e hicieron un gran trabajo por un precio justo.',
+    },
+    {
+      id: 'google-adalyn-peacock',
+      author: 'Adalyn Peacock',
+      location: 'Google Review · Verified',
+      rating: 5,
+      dateEn: 'Google · 1 year ago',
+      dateEs: 'Google · Hace un año',
+      textEn: 'they cleared my back yard. very good services',
+      textEs: 'Limpiaron mi patio trasero. Muy buenos servicios.',
+    },
+    {
+      id: 'google-jeb-ellenberger',
+      author: 'jeb ellenberger',
+      location: 'Google Review · Verified',
+      rating: 5,
+      dateEn: 'Google · 1 year ago',
+      dateEs: 'Google · Hace un año',
+      textEn: 'had them clear my 6 acre lot, came out great!!!',
+      textEs: 'Les pedí limpiar mi terreno de 6 acres, ¡quedó genial!',
+    },
+    {
+      id: 'google-lily-reed',
+      author: 'Lily Reed',
+      location: 'Google Review · Verified',
+      rating: 5,
+      dateEn: 'Google · 1 year ago',
+      dateEs: 'Google · Hace un año',
+      textEn: 'He’d them demolish 2 of my houses.you could never tell the were there.',
+      textEs: 'Demolieron 2 de mis casas y ni se nota que alguna vez estuvieron ahí.',
+    },
+    {
+      id: 'google-ashtyn-gibbs',
+      author: 'Ashtyn Gibbs',
+      location: 'Google Review · Verified',
+      rating: 5,
+      dateEn: 'Google · 1 year ago',
+      dateEs: 'Google · Hace un año',
+      textEn: 'the service is very good',
+      textEs: 'El servicio es muy bueno.',
+    },
+    {
+      id: 'fb-aj-megas',
+      author: 'AJ Megas',
+      location: 'Facebook Recommendation · Verified',
+      rating: 5,
+      dateEn: 'Facebook Review',
+      dateEs: 'Reseña en Facebook',
+      textEn:
+        'North Florida Land Services cleared 2 of my lots and mulched another lot for me. They did it in a reasonable time and did quality work. I’ve used multiple companies for land clearing and mulching but I’ve never had a company leave it spotless like these guys. I will not use a different company again. These guys have my business every time.',
+      textEs:
+        'North Florida Land Services limpió 2 de mis lotes y trituró otro. Lo hicieron en un tiempo razonable y con gran calidad. He usado varias empresas y nunca habían dejado el terreno tan impecable. No volveré a contratar a otra compañía.',
+    },
+    {
+      id: 'fb-pam-johnson',
+      author: 'Pam Johnson',
+      location: 'Facebook Recommendation · Verified',
+      rating: 5,
+      dateEn: 'Facebook Review',
+      dateEs: 'Reseña en Facebook',
+      textEn: 'They cleared my acre lot in 2 days and left It spotless.',
+      textEs: 'Limpiaron mi lote de un acre en 2 días y lo dejaron impecable.',
+    },
+    {
+      id: 'fb-lilly-ellenberger',
+      author: 'Lilly Ellenberger',
+      location: 'Facebook Recommendation · Verified',
+      rating: 5,
+      dateEn: 'Facebook Review',
+      dateEs: 'Reseña en Facebook',
+      textEn: 'Had them build me a gravel driveway, couldn’t be happier.',
+      textEs: 'Me construyeron una entrada de grava y no podría estar más feliz con el resultado.',
+    },
+  ],
   faqs: [
     {
       id: 'faq-areas',
       questionEn: 'What areas does North Florida Land Services, LLC serve?',
       questionEs: '¿Qué zonas atiende North Florida Land Services, LLC?',
       answerEn:
-        'We are based at 2826 State Road 13 North, Saint Johns, FL 32259 and serve St. Johns County, Jacksonville, St. Augustine, Nocatee, Ponte Vedra, Julington Creek, Fruit Cove, Green Cove Springs, and surrounding Northeast Florida counties.',
+        'We travel within 50 miles of Saint Johns, FL 32259 (and further depending on the job), serving St. Johns, Duval, Clay, Flagler, Putnam & Nassau Counties — including Jacksonville, St. Augustine, Nocatee, Ponte Vedra, Fruit Cove, and Green Cove Springs.',
       answerEs:
-        'Estamos ubicados en 2826 State Road 13 North, Saint Johns, FL 32259 y atendemos el Condado de St. Johns, Jacksonville, St. Augustine, Nocatee, Ponte Vedra, Julington Creek, Fruit Cove, Green Cove Springs y áreas cercanas del Noreste de Florida.',
+        'Nos trasladamos hasta 50 millas desde Saint Johns, FL 32259 (o más lejos según el proyecto), atendiendo los condados de St. Johns, Duval, Clay, Flagler, Putnam y Nassau.',
+    },
+    {
+      id: 'faq-rates',
+      questionEn: 'What are your standard rates and minimum charge?',
+      questionEs: '¿Cuál es su tarifa estándar y el mínimo?',
+      answerEn:
+        'Our published standard hourly rate is $150/hr with a 3-hour minimum ($450 min). For larger acreage, clearing, demolition, or gravel driveways, call or text (904) 729-5362 for a free on-site quote.',
+      answerEs:
+        'Nuestra tarifa estándar publicada es de $150/hora con un mínimo de 3 horas ($450 mín.). Para proyectos grandes, demolición o entradas de grava, llama o envía texto al (904) 729-5362 para un estimado gratis en sitio.',
     },
     {
       id: 'faq-company',
       questionEn: 'Who owns and operates North Florida Land Services, LLC?',
       questionEs: '¿Quién opera North Florida Land Services, LLC?',
       answerEn:
-        'North Florida Land Services, LLC is an active Florida Limited Liability Company (Sunbiz #L25000058557, filed February 2025) operated locally out of Saint Johns, FL by managing members Jackson Devane and Jeb Ellenberger.',
+        'North Florida Land Services, LLC is an active Florida Limited Liability Company (Sunbiz #L25000058557, filed February 2025) operated locally out of 2826 State Road 13 North, Saint Johns, FL 32259 by managing members Jackson Devane and Jeb Ellenberger.',
       answerEs:
-        'North Florida Land Services, LLC es una compañía activa registrada en Florida (Sunbiz #L25000058557, febrero de 2025) operada localmente en Saint Johns, FL por Jackson Devane y Jeb Ellenberger.',
+        'North Florida Land Services, LLC es una compañía activa en Florida (Sunbiz #L25000058557, febrero de 2025) operada desde 2826 State Road 13 North, Saint Johns, FL 32259 por Jackson Devane y Jeb Ellenberger.',
     },
     {
       id: 'faq-services',
       questionEn: 'What types of land clearing and demolition work do you handle?',
       questionEs: '¿Qué tipos de limpieza de terrenos y demolición realizan?',
       answerEn:
-        'We specialize in Demolition, Land Clearing, and Forestry Mulching—plus site prep and rough grading, driveway cut-ins, stump and root clearing, storm debris cleanup, and fence-line or trail clearing for residential lots and larger acreage.',
+        'We handle demolition (structures & motorhomes), large-scale land clearing (up to 43+ acres), air-curtain burning, forestry mulching, pond bank clearing, rough grading, stump pulling, and crushed concrete / millings driveways.',
       answerEs:
-        'Nos especializamos en Demolición, Limpieza de Terrenos y Triturado Forestal, además de preparación de sitios, nivelación, apertura de entradas, retiro de tocones, limpieza de tormentas y despeje de cercas o senderos.',
-    },
-    {
-      id: 'faq-mulching',
-      questionEn: 'Why choose forestry mulching instead of burning or hauling?',
-      questionEs: '¿Por qué elegir triturado forestal en lugar de quemar o acarrear?',
-      answerEn:
-        'Forestry mulching clears dense palmetto, vines, and small trees in a single pass—returning organic mulch directly to the soil to reduce erosion and eliminate hauling fees and burn permits.',
-      answerEs:
-        'El triturado forestal despeja palma enana, enredaderas y árboles pequeños en una sola pasada, devolviendo mantillo orgánico al suelo para controlar la erosión y evitar costos de acarreo o permisos de quema.',
+        'Realizamos demolición (estructuras y casas rodantes), limpieza de terrenos (hasta 43+ acres), quema con cortina de aire, triturado forestal, limpieza de estanques, nivelación, extracción de tocones y entradas de concreto triturado.',
     },
     {
       id: 'faq-estimate',
       questionEn: 'How do I schedule a free on-site estimate?',
       questionEs: '¿Cómo agendo una evaluación gratuita en sitio?',
       answerEn:
-        'Use the live booking calendar on this page, submit the quick estimate form at the top, chat with Kristen (our virtual assistant), or message us directly on our Facebook page.',
+        'Call or text us anytime at (904) 729-5362, email northflandservices@gmail.com, use the live booking calendar above, or chat right here with Kristen.',
       answerEs:
-        'Usa el calendario en vivo de esta página, envía el formulario de cotización arriba, chatea con Kristen (nuestra asistente virtual) o escríbenos directamente en nuestra página de Facebook.',
+        'Llama o envía texto al (904) 729-5362, escribe a northflandservices@gmail.com, usa el calendario en vivo arriba o chatea con Kristen.',
     },
   ],
 };

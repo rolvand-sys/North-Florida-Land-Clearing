@@ -614,12 +614,12 @@ function resolveOfflineKristenResponse(
       return {
         bubbles: isEs
           ? [
-              `Ofrecemos demolición, limpieza de terrenos, triturado forestal, preparación de sitios y nivelación, apertura de entradas y retiro de tocones o restos de tormentas.`,
-              `¿Qué trabajo necesitas realizar y cuántos acres tiene tu propiedad?`,
+              `Trabajamos con excavadoras CASE y CAT, cargador frontal y quemador de cortina de aire para demolición, limpieza (hasta 43+ acres), triturado forestal, estanques y entradas de concreto triturado.`,
+              `Nuestra tarifa estándar publicada es de $150/hora (mínimo 3 horas) dentro de 50 millas de Saint Johns (32259). ¿Cuántos acres tiene tu terreno?`,
             ]
           : [
-              `We handle demolition, land clearing, forestry mulching, site prep and rough grading, driveway cut-ins, stump removal, and storm debris cleanup.`,
-              `What kind of land work do you need, and roughly how many acres?`,
+              `We run CASE & CAT excavators, wheel loaders, and air-curtain burners for demolition, motorhome disposal, clearing (up to 43+ acres), forestry mulching, pond banks, and crushed concrete driveways.`,
+              `Our standard rate is $150/hr (3-hour minimum) within 50 miles of 32259. What kind of work do you need?`,
             ],
         nextDraft: workingDraft,
       };
@@ -629,12 +629,12 @@ function resolveOfflineKristenResponse(
       return {
         bubbles: isEs
           ? [
-              `Puedes leer reseñas y publicaciones reales en nuestro perfil oficial de Google Business (https://share.google/ATlXjauyqnbZxnGLy) o en Facebook (https://www.facebook.com/NorthFloridaLandServices/).`,
-              `¿Te gustaría que te ayudemos a agendar una evaluación gratuita en sitio?`,
+              `Contamos con 5.0 estrellas en Google (11 reseñas) y 100% de recomendación en Facebook (6 reseñas). Clientes como Chuck Keller, Kris Braddock, Lily Reed, AJ Megas, Pam Johnson y Lilly Ellenberger destacan la limpieza impecable, precios justos y rapidez.`,
+              `Puedes leer las 9 reseñas verificadas en la página o llamar al (904) 729-5362.`,
             ]
           : [
-              `You can check live customer feedback and recent posts on our Google Business Profile (https://share.google/ATlXjauyqnbZxnGLy) or Facebook page (https://www.facebook.com/NorthFloridaLandServices/).`,
-              `Would you like to book a free on-site walkthrough?`,
+              `We hold a 5.0-star rating on Google (11 reviews) and 100% recommend on Facebook (6 reviews)—praised by clients like Chuck Keller, Kris Braddock, Lily Reed, AJ Megas, Pam Johnson & Lilly Ellenberger for spotless results, fair pricing, and fast turnaround.`,
+              `Read all 9 verified reviews on the page, book a free walkthrough, or call/text (904) 729-5362!`,
             ],
         nextDraft: workingDraft,
       };
@@ -644,16 +644,12 @@ function resolveOfflineKristenResponse(
       return {
         bubbles: isEs
           ? [
-              biz.phone
-                ? `Estamos ubicados en 2826 State Road 13 North, Saint Johns, FL 32259 (Tel: ${biz.phone}). ${biz.operatingHours.es}.`
-                : `Estamos ubicados en 2826 State Road 13 North, Saint Johns, FL 32259. Agenda una evaluación gratis aquí mismo o escríbenos en Facebook.`,
-              `Atendemos ${biz.serviceArea}. ¿En qué ciudad o condado está tu propiedad?`,
+              `Estamos en 2826 State Road 13 North, Saint Johns, FL 32259 · Tel/Texto: (904) 729-5362 · Email: northflandservices@gmail.com. Siempre abiertos.`,
+              `Viajamos hasta 50 millas de 32259 (o más según el trabajo). ¿En qué ciudad está tu propiedad?`,
             ]
           : [
-              biz.phone
-                ? `We are based at 2826 State Road 13 North, Saint Johns, FL 32259 (Phone: ${biz.phone}). ${biz.operatingHours.en}.`
-                : `We are based at 2826 State Road 13 North, Saint Johns, FL 32259. Book a free walkthrough right here or message us on Facebook!`,
-              `We serve ${biz.serviceArea}. Which city or county is your property in?`,
+              `We're based at 2826 State Road 13 North, Saint Johns, FL 32259 · Call/Text: (904) 729-5362 · Email: northflandservices@gmail.com. Always open!`,
+              `We travel within 50 miles of 32259 (or further depending on the job). Which city is your property in?`,
             ],
         nextDraft: workingDraft,
       };

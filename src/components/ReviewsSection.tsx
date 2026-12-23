@@ -56,19 +56,30 @@ export function ReviewsSection() {
                 </div>
                 <p className="text-xs font-mono text-[#D6D1C3]/85">
                   {language === 'es'
-                    ? `${reviewCount} reseñas verificadas en Google`
-                    : `${reviewCount} verified Google reviews`}
+                    ? `${reviewCount} reseñas Google · 100% FB (6)`
+                    : `${reviewCount} Google reviews · 100% FB (6)`}
                 </p>
               </div>
-              <a
-                href={GOOGLE_REVIEWS_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-[var(--cv-primary)] hover:bg-[var(--cv-primary-dark)] text-[#111317] px-4 py-2.5 text-xs font-bold transition-colors whitespace-nowrap"
-              >
-                <span>{language === 'es' ? 'Ver en Google' : 'View on Google'}</span>
-                <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
-              </a>
+              <div className="flex flex-wrap gap-2">
+                <a
+                  href={GOOGLE_REVIEWS_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-[var(--cv-primary)] hover:bg-[var(--cv-primary-dark)] text-[#111317] px-3.5 py-2.5 text-xs font-bold transition-colors whitespace-nowrap"
+                >
+                  <span>{language === 'es' ? 'Google' : 'Google'}</span>
+                  <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+                </a>
+                <a
+                  href={FACEBOOK_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-1.5 rounded-lg border border-white/25 hover:border-[var(--cv-accent)] bg-white/5 hover:bg-white/10 text-white px-3.5 py-2.5 text-xs font-semibold transition-colors whitespace-nowrap"
+                >
+                  <Facebook className="w-3.5 h-3.5 text-[var(--cv-accent)]" aria-hidden="true" />
+                  <span>Facebook</span>
+                </a>
+              </div>
             </div>
           ) : (
             <div className="flex flex-wrap items-center gap-3 shrink-0">
@@ -96,7 +107,7 @@ export function ReviewsSection() {
 
         {hasReviews ? (
           <>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
               {reviews.map((review) => {
                 const text = language === 'es' ? review.textEs : review.textEn;
                 const date = language === 'es' ? review.dateEs : review.dateEn;

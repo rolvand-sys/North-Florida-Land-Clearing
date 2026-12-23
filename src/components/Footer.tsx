@@ -119,7 +119,7 @@ export function Footer({
                   className="inline-flex items-center gap-2.5 text-white hover:text-[var(--cv-accent)] transition-colors"
                 >
                   <Facebook className="w-4 h-4 text-[var(--cv-accent)] shrink-0" aria-hidden="true" />
-                  <span>North Florida Land Services</span>
+                  <span>Facebook · 100% Recommend (6)</span>
                 </a>
               </li>
               <li className="flex items-start gap-2.5 pt-1">
@@ -240,8 +240,8 @@ export function Footer({
                 </p>
                 <p className="text-xs text-[#D6D1C3]/85">
                   {language === 'es'
-                    ? 'Agenda una evaluación gratuita en sitio en el calendario o escríbenos directamente en nuestra página oficial de Facebook.'
-                    : 'Book your free on-site property evaluation on the calendar or message us directly on our official Facebook page.'}
+                    ? 'Tarifa estándar $150/hr (mínimo 3 hrs) · Radio de 50 millas desde 32259. Llama o escribe al (904) 729-5362 o northflandservices@gmail.com.'
+                    : 'Standard rate $150/hr (3-hr minimum) · Travel within 50 miles of 32259. Call/text (904) 729-5362 or email northflandservices@gmail.com.'}
                 </p>
               </div>
               <div className="flex flex-wrap gap-1.5 shrink-0">
